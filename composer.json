@@ -2,7 +2,7 @@
     "name": "infrangible/m2-context-topmenu",
     "description": "Lets the top navigation menu differ by customer context, such as customer group, without wrong menus being served from the cache.",
     "type": "magento2-module",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "license": "MIT",
     "keywords": [
         "Magento",
@@ -14,7 +14,7 @@
         "customer group specific navigation",
         "top menu by customer context"
     ],
-    "homepage": "https://github.com/infrangible-dev/m2-context-topmenu",
+    "homepage": "https://www.infrangible.dev/modules/context-topmenu",
     "authors": [
         {
             "name": "Andreas Knollmann",
@@ -24,9 +24,13 @@
         }
     ],
     "require": {
-        "php": ">=7.1",
-        "magento/framework": "~102.0.0|~103.0.0",
-        "infrangible/m2-foundation": "~2.2.0"
+        "php": ">=8.1",
+        "infrangible/m2-foundation": "~3.0.2",
+        "magento/framework": "~103.0.6",
+        "magento/module-theme": "~101.1.6"
+    },
+    "require-dev": {
+        "infrangible/phpstan-magento": "~1.2.0"
     },
     "autoload": {
         "files": [
